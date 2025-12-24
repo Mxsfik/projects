@@ -1,0 +1,57 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7A18"/>
+      <stop offset="1" stop-color="#FFB000"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="rgba(0,0,0,0.18)"/>
+    </filter>
+  </defs>
+
+  <!-- Transparent canvas (lets it look clean on orange login screens) -->
+  <rect width="512" height="512" rx="96" fill="transparent"/>
+
+  <!-- White badge -->
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#FFFFFF" filter="url(#shadow)"/>
+
+  <!-- Key + circuits (subtle background) -->
+  <g opacity="0.16">
+    <circle cx="198" cy="270" r="62" fill="none" stroke="url(#orange)" stroke-width="16"/>
+    <rect x="250" y="262" width="170" height="14" rx="7" fill="url(#orange)"/>
+    <rect x="360" y="276" width="36" height="12" rx="6" fill="url(#orange)"/>
+    <path d="M132 156 H220 V190" fill="none" stroke="#111318" stroke-width="6" stroke-linecap="round"/>
+    <path d="M380 160 H292 V196" fill="none" stroke="#111318" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="220" cy="190" r="7" fill="#111318"/>
+    <circle cx="292" cy="196" r="7" fill="#111318"/>
+  </g>
+
+  <!-- Cursive F (orange stroke + black accent for contrast) -->
+  <g>
+    <!-- black shadow stroke (under) -->
+    <path d="M304 156
+             C258 156 236 183 240 214
+             C245 246 286 247 314 234
+             C337 223 350 202 344 184
+             C337 160 308 164 290 184
+             C258 218 256 283 264 328
+             C273 382 325 388 356 370"
+          fill="none" stroke="#111318" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+
+    <!-- orange main stroke (top) -->
+    <path d="M304 152
+             C258 152 236 179 240 210
+             C245 242 286 243 314 230
+             C337 219 350 198 344 180
+             C337 156 308 160 290 180
+             C258 214 256 279 264 324
+             C273 378 325 384 356 366"
+          fill="none" stroke="url(#orange)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- flourish cross-stroke -->
+    <path d="M232 250 C266 236 326 236 366 252"
+          fill="none" stroke="#111318" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+    <path d="M232 246 C266 232 326 232 366 248"
+          fill="none" stroke="url(#orange)" stroke-width="8" stroke-linecap="round" opacity="0.95"/>
+  </g>
+</svg>
